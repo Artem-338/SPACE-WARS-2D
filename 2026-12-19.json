@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-19",
+  "title": "Плотный туман",
+  "modifier": "fog",
+  "reward": 15,
+  "target_wave": 5,
+  "map": "Fog",
+  "character": "Normal",
+  "weapons": ["Pistol", "Shotgun"]
+}
