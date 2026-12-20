@@ -5,7 +5,7 @@
   "reward": 20,
   "target_wave": 5,
   "character": "Tank",
-  "weapons": ["Sniper Rifle", "None"],
+  "weapons": ["Sniper Rifle", ""],
   "map": {
     "desc": "Тестик дейли уровня.",
     "size": "Vector2(1700, 950)",
