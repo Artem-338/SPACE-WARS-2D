@@ -3,7 +3,7 @@
   "title": "Тест2a",
   "modifier": "fog",
   "reward": 20,
-  "target_wave": 5,
+  "target_wave": 3,
   "character": "Sprinter",
   "weapons": ["Sniper Rifle", ""],
   "map": {
