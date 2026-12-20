@@ -4,7 +4,7 @@
   "modifier": "fog",
   "reward": 20,
   "target_wave": 5,
-  "character": "Tank",
+  "character": "Sprinter",
   "weapons": ["Sniper Rifle", ""],
   "map": {
     "desc": "Тестик дейли уровня.",
