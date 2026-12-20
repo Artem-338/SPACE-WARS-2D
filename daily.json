@@ -21,6 +21,6 @@
       {"rect": "Rect2(0, 0, 1700, 950)", "type": "slow", "mult": 0.8}
     ],
     "spawn_points": "all",
-    "modifiers": {"friction": 0.85}
+    "modifiers": {"friction": 0.85, "on-slow-bullets": true, "on-slow-enemy": true}
   }
 }
